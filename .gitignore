@@ -1,0 +1,6 @@
+.next
+node_modules/.cache
+.env
+*.local.env
+.DS_Store
+next-env.d
